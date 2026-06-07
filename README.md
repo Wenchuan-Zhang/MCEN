@@ -1,10 +1,15 @@
 # MCEN — Mamba-based Prediction of Pathological Complete Response in Breast Cancer
 
-Official implementation of:
+Code accompanying the paper:
 
 > **Deep learning prediction of pathological complete response in breast cancer using Mamba architecture**
-> Wenchuan Zhang, Shuwan Zhang, Fengling Li, Yuanyuan Zhao, Jing Fu, Xiuli Xiao, Ting Yin, Qingjie Lv, Yuhao Yi, Hong Bu.
-> *npj Digital Medicine*, 2026. DOI: [10.1038/s41746-026-02849-2](https://www.nature.com/articles/s41746-026-02849-2)
+> *npj Digital Medicine*, 2026.
+
+<p align="center">
+  <a href="https://www.nature.com/articles/s41746-026-02849-2">
+    <img src="https://img.shields.io/badge/Paper-npj%20Digital%20Medicine-b31b1b?style=for-the-badge" alt="Read the paper">
+  </a>
+</p>
 
 <p align="center">
   <img src="figures/figure1.png" width="620" alt="MCEN overview">
@@ -114,7 +119,7 @@ The most relevant options are:
 
 ---
 
-## Citation
+## Reference
 
 ```bibtex
 @article{zhang2026mcen,
