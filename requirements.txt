@@ -1,0 +1,25 @@
+# Core DL stack (install torch separately to match your CUDA — see README)
+timm>=0.9.0
+numpy
+pandas
+scikit-learn
+scipy
+h5py
+pyyaml
+einops
+tqdm
+
+# WSI handling & heatmaps
+openslide-python
+opencv-python
+Pillow
+matplotlib
+
+# Experiment logging
+wandb
+
+# Mamba CUDA kernels (also: `pip install -e mamba` for the vendored mamba_ssm)
+causal-conv1d>=1.1.0
+
+# FLOPs / profiling (used by flops.ipynb and inference_pa_flops_time*.py)
+fvcore

@@ -1,0 +1,11 @@
+# MCEN configuration — pathological complete response (pCR) prediction in breast cancer
+#
+# These are the only fields consumed by the model (main.py -> MambaMIL).
+# All optimization settings (epochs, learning rate, weight decay, folds, ...) are
+# passed on the command line and therefore are NOT duplicated here.
+
+num_classes: 2      # binary task: pCR vs. non-pCR
+n_features: 512     # patch-feature dimension of the encoder
+                    #   CONCH = 512 | UNI = 1024 | CTransPath = 768 | ViT-S/16 = 384
+act: relu           # activation in the feature-projection head
+dropout: 0.25       # dropout in the feature-projection head
